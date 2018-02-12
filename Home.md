@@ -1,6 +1,6 @@
-Welcome to the dataStativ wiki!
+**# Welcome to the dataStativ wiki!**
 
-2018-02-12
+## 2018-02-12 echarts使用
     echarts使用过程报错如下，百度无法找到原因：
 jquery.min.js:2 jQuery.Deferred exception: t.count is not a function TypeError: t.count is not a function
     at yI.xI.initData (http://localhost/modules/echarts.min.js:1:326212)
